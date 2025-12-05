@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultimate Password Strength Checker 💥</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Ultimate Password Strength Checker 🔒</h1>
+    
+    <div class="password-card">
+        <input type="password" id="password" placeholder="Enter your password...">
+        <button id="copy-btn">📋 Copy</button>
+    </div>
+
+    <div id="strength-info">
+        <span id="strength-emoji">😶</span>
+        <span id="strength-text">Strength: </span>
+    </div>
+
+    <div class="strength-bar">
+        <div id="strength-bar-fill"></div>
+    </div>
+
+    <div id="fun-message">Enter a password to see magic! 🎩✨</div>
+
+    <div id="gif-container">
+        <img id="strength-gif" src="https://media.giphy.com/media/l3vR85PnGsBwu1PFK/giphy.gif" alt="GIF" />
+    </div>
+
+    <div id="hints">
+        <ul>
+            <li id="hint-length">At least 6 characters</li>
+            <li id="hint-uppercase">Include uppercase & lowercase letters</li>
+            <li id="hint-number">Add numbers</li>
+            <li id="hint-symbol">Add special symbols</li>
+        </ul>
+    </div>
+
+    <div class="actions">
+        <button id="theme-toggle">🌙 Dark Mode</button>
+        <button id="share-btn">📢 Share Achievement</button>
+    </div>
+</div>
+
+<canvas id="confetti-canvas"></canvas>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</body>
+</html>
